@@ -30,4 +30,15 @@ mobile carrier, as it always does.
 - Answer, place or end a call from your Mac. You talk on your phone.
 - See your recent calls and your phone's contacts on your Mac, and dial from a keypad.
 
+## Use it from an AI app
+
+ChatGPT for Mac, Codex or Claude can read your messages, contacts and calls through Blue Pigeon, and write texts for you.
+This is off until you allow it. What an AI app reads goes to the company that runs it.
+
+1. On your Mac, choose Blue Pigeon > AI Apps… and press Allow.
+2. Press Copy Setup, paste it into the AI app and send it. Then restart that app.
+3. Keep Blue Pigeon open. It asks you on your Mac before every text message and every call.
+
+ChatGPT in a browser or on a phone cannot connect to Blue Pigeon.
+
 Each release lists its files' SHA-256 checksums in `SHA256SUMS`.
