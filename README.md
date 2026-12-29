@@ -3,7 +3,7 @@
 Read and answer your Android phone's text messages from your Mac, over Bluetooth.
 
 **[Download the newest version](https://github.com/OmidToTheChaos/blue-pigeon/releases/latest)**: under "Assets",
-the `.dmg` file is for your Mac and the `.apk` file is for your phone.
+the `.dmg` file is for your Mac and the `.apk` file is for your phone (two `.apk` files there are the same app).
 
 ## Install
 
@@ -22,6 +22,11 @@ source.
 
 Blue Pigeon on your Mac works with the first phone that connects to it. Your phone sends each text message through your
 mobile carrier, as it always does.
+
+## Updates
+
+Blue Pigeon on your Mac updates itself while you are not using it. It has to be in your Applications folder.
+On your phone, a notice tells you about a new version: tap it, then install the downloaded file.
 
 ## What it does
 
