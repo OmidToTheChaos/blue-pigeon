@@ -30,8 +30,9 @@ On your phone, a notice tells you about a new version: tap it, then install the 
 
 ## What it does
 
-- Shows recent conversations from your phone on your Mac. New messages appear as they arrive.
+- Shows all text messages from your phone on your Mac, and searches them. New ones appear as they arrive.
 - Write a new message or reply from your Mac. Your phone sends it.
+- Copy a one-time code from a message with one click.
 - Answer, place or end a call from your Mac. You talk on your phone.
 - See your recent calls and your phone's contacts on your Mac, and dial from a keypad.
 
